@@ -1,8 +1,8 @@
 ---
 title: "When Is Diversity Rewarded in Cooperative Multi-Agent Learning?"
 authors:
-- Michael Amir 
 - admin
+- Michael Amir 
 - prorok
 date: "2026-04-01T00:00:00Z"
 doi: ""
