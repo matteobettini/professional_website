@@ -49,7 +49,7 @@ links:
 - name: Code (SWE-Bench Pro Sequential)
   url: https://github.com/RomainFrog/swebench-pro-sequential
 url_pdf:
-url_code: 'https://github.com/RomainFrog/swebench-pro-sequential'
+url_code: ''
 url_dataset: ''
 url_poster: ''
 url_project: ''
