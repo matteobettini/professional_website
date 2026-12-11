@@ -31,7 +31,7 @@ links:
 - name: Blog post
   url: https://research.meta.ai/blog/psival
 url_pdf:
-url_video: https://research.meta.ai/blog/psival
+url_video: ''
 url_code: ''
 url_dataset: ''
 url_poster: ''
