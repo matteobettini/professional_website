@@ -48,7 +48,7 @@ summary: We introduce Meta Agents Research Environments (ARE), a research platfo
 tags:
 - Software library
 - LLM Agents
-featured: True
+featured: false
 
 links:
 - name: Docs
